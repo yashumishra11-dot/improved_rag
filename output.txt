@@ -1,0 +1,323 @@
+Total loaded documents: 4
+Total chunks created: 4
+Indexed 4 chunks into shopkart_policy_kb_v2.
+PRINTING METADATA ----> [{'source': 'refunds_policy.txt', 'category': 'refunds', 'file_type': 'txt', 'chunk_index': 0}, {'source': 'returns_policy.txt', 'category': 'returns', 'file_type': 'txt', 'chunk_index': 0}, {'source': 'shipping_policy.txt', 'category': 'shipping', 'file_type': 'txt', 'chunk_index': 0}, {'source': 'warranty_policy.txt', 'category': 'warranty', 'file_type': 'txt', 'chunk_index': 0}]
+Knowledge base build complete.
+
+--- BASELINE (original prompt, no filter, top_k=3) ---
+
+========================================================================
+RUN: top_k=3 | filter=False | strict=False
+========================================================================
+
+========================================================================
+Customer question: Can I return a laptop charger if the box is opened?
+========================================================================
+
+Rank 1
+  Category : returns
+  Source   : returns_policy.txt
+  Distance : 0.6349
+  Text     : ShopKart Returns Policy. Unopened items in original packaging may be returned within 7 calendar days of delivery. Return requests must be raised on the app before the window closes. Opened or used items are not eligible unless defective or damaged on arrival. Defect claims need photos within 48 hours of delivery. Electronics must pass warehouse quality check. Personal care and opened software keys cannot be returned unless defective.
+
+Rank 2
+  Category : refunds
+  Source   : refunds_policy.txt
+  Distance : 0.7441
+  Text     : ShopKart Refund Policy. Refunds are credited within 5 to 7 business days after the returned item passes warehouse verification. Cash-on-delivery orders are refunded to the original UPI or bank account only. Partial refunds may apply for missing packaging or accessories. Track status in the ShopKart app under Orders.
+
+Rank 3
+  Category : warranty
+  Source   : warranty_policy.txt
+  Distance : 0.7909
+  Text     : ShopKart Warranty Policy. Electronics carry a 12-month manufacturer warranty from delivery date for manufacturing defects under normal use. Warranty does not cover physical damage, liquid exposure, unauthorised repair, or misuse. Claims need invoice, serial number, and photos within the warranty period.
+
+Answer: Since you've opened the box, it's under the condition for opened items. Unfortunately, according to our policy, opened or used items are not eligible for returns unless defective. Would you like to proceed with a defect claim, which will require submitting photos within 48 hours of delivery?
+------------------------------------------------------------------------
+
+========================================================================
+Customer question: Is UPI refund available for prepaid orders?
+========================================================================
+
+Rank 1
+  Category : refunds
+  Source   : refunds_policy.txt
+  Distance : 0.4793
+  Text     : ShopKart Refund Policy. Refunds are credited within 5 to 7 business days after the returned item passes warehouse verification. Cash-on-delivery orders are refunded to the original UPI or bank account only. Partial refunds may apply for missing packaging or accessories. Track status in the ShopKart app under Orders.
+
+Rank 2
+  Category : returns
+  Source   : returns_policy.txt
+  Distance : 0.7680
+  Text     : ShopKart Returns Policy. Unopened items in original packaging may be returned within 7 calendar days of delivery. Return requests must be raised on the app before the window closes. Opened or used items are not eligible unless defective or damaged on arrival. Defect claims need photos within 48 hours of delivery. Electronics must pass warehouse quality check. Personal care and opened software keys cannot be returned unless defective.
+
+Rank 3
+  Category : warranty
+  Source   : warranty_policy.txt
+  Distance : 0.8550
+  Text     : ShopKart Warranty Policy. Electronics carry a 12-month manufacturer warranty from delivery date for manufacturing defects under normal use. Warranty does not cover physical damage, liquid exposure, unauthorised repair, or misuse. Claims need invoice, serial number, and photos within the warranty period.
+
+Answer: I do not have enough information in the provided policy excerpts regarding UPI refunds for prepaid orders.
+------------------------------------------------------------------------
+
+========================================================================
+Customer question: I returned a defective kettle on COD last week. When will the refund reach my UPI?
+========================================================================
+
+Rank 1
+  Category : refunds
+  Source   : refunds_policy.txt
+  Distance : 0.5114
+  Text     : ShopKart Refund Policy. Refunds are credited within 5 to 7 business days after the returned item passes warehouse verification. Cash-on-delivery orders are refunded to the original UPI or bank account only. Partial refunds may apply for missing packaging or accessories. Track status in the ShopKart app under Orders.
+
+Rank 2
+  Category : returns
+  Source   : returns_policy.txt
+  Distance : 0.6974
+  Text     : ShopKart Returns Policy. Unopened items in original packaging may be returned within 7 calendar days of delivery. Return requests must be raised on the app before the window closes. Opened or used items are not eligible unless defective or damaged on arrival. Defect claims need photos within 48 hours of delivery. Electronics must pass warehouse quality check. Personal care and opened software keys cannot be returned unless defective.
+
+Rank 3
+  Category : warranty
+  Source   : warranty_policy.txt
+  Distance : 0.8273
+  Text     : ShopKart Warranty Policy. Electronics carry a 12-month manufacturer warranty from delivery date for manufacturing defects under normal use. Warranty does not cover physical damage, liquid exposure, unauthorised repair, or misuse. Claims need invoice, serial number, and photos within the warranty period.
+
+Answer: According to Excerpt 1 (refunds_policy.txt), refunds are credited within 5 to 7 business days after the returned item passes warehouse verification. Since you returned the kettle on COD, the refund will be credited to your original UPI.
+------------------------------------------------------------------------
+
+========================================================================
+Customer question: My earphones got water damage after 8 months. Is repair covered?
+========================================================================
+
+Rank 1
+  Category : warranty
+  Source   : warranty_policy.txt
+  Distance : 0.7068
+  Text     : ShopKart Warranty Policy. Electronics carry a 12-month manufacturer warranty from delivery date for manufacturing defects under normal use. Warranty does not cover physical damage, liquid exposure, unauthorised repair, or misuse. Claims need invoice, serial number, and photos within the warranty period.
+
+Rank 2
+  Category : returns
+  Source   : returns_policy.txt
+  Distance : 0.8849
+  Text     : ShopKart Returns Policy. Unopened items in original packaging may be returned within 7 calendar days of delivery. Return requests must be raised on the app before the window closes. Opened or used items are not eligible unless defective or damaged on arrival. Defect claims need photos within 48 hours of delivery. Electronics must pass warehouse quality check. Personal care and opened software keys cannot be returned unless defective.
+
+Rank 3
+  Category : refunds
+  Source   : refunds_policy.txt
+  Distance : 0.9449
+  Text     : ShopKart Refund Policy. Refunds are credited within 5 to 7 business days after the returned item passes warehouse verification. Cash-on-delivery orders are refunded to the original UPI or bank account only. Partial refunds may apply for missing packaging or accessories. Track status in the ShopKart app under Orders.
+
+Answer: Based on the provided policy excerpts, I can tell you that warranty does not cover physical damage, such as water exposure (Excerpt 1). Therefore, the repair for water-damaged earphones is not covered under warranty.
+------------------------------------------------------------------------
+
+========================================================================
+Customer question: Will express shipping reach my non-metro pin code in 1 day?
+========================================================================
+
+Rank 1
+  Category : shipping
+  Source   : shipping_policy.txt
+  Distance : 0.4566
+  Text     : ShopKart Shipping Policy. Standard delivery takes 3 to 5 business days after dispatch on business days only. Express delivery is paid and arrives in 1 to 2 business days in metro cities only. Non-metro pin codes are not eligible for express timelines. Orders after 6 PM dispatch next business day. Customers receive tracking links once the courier picks up the package.
+
+Rank 2
+  Category : refunds
+  Source   : refunds_policy.txt
+  Distance : 0.6909
+  Text     : ShopKart Refund Policy. Refunds are credited within 5 to 7 business days after the returned item passes warehouse verification. Cash-on-delivery orders are refunded to the original UPI or bank account only. Partial refunds may apply for missing packaging or accessories. Track status in the ShopKart app under Orders.
+
+Rank 3
+  Category : returns
+  Source   : returns_policy.txt
+  Distance : 0.7061
+  Text     : ShopKart Returns Policy. Unopened items in original packaging may be returned within 7 calendar days of delivery. Return requests must be raised on the app before the window closes. Opened or used items are not eligible unless defective or damaged on arrival. Defect claims need photos within 48 hours of delivery. Electronics must pass warehouse quality check. Personal care and opened software keys cannot be returned unless defective.
+
+Answer: According to our Shipping Policy (Excerpt 1), non-metro pin codes are not eligible for express timelines.
+------------------------------------------------------------------------
+
+========================================================================
+Customer question: I ordered at 7 PM yesterday. When will standard shipping dispatch?
+========================================================================
+
+Rank 1
+  Category : shipping
+  Source   : shipping_policy.txt
+  Distance : 0.4442
+  Text     : ShopKart Shipping Policy. Standard delivery takes 3 to 5 business days after dispatch on business days only. Express delivery is paid and arrives in 1 to 2 business days in metro cities only. Non-metro pin codes are not eligible for express timelines. Orders after 6 PM dispatch next business day. Customers receive tracking links once the courier picks up the package.
+
+Rank 2
+  Category : returns
+  Source   : returns_policy.txt
+  Distance : 0.6939
+  Text     : ShopKart Returns Policy. Unopened items in original packaging may be returned within 7 calendar days of delivery. Return requests must be raised on the app before the window closes. Opened or used items are not eligible unless defective or damaged on arrival. Defect claims need photos within 48 hours of delivery. Electronics must pass warehouse quality check. Personal care and opened software keys cannot be returned unless defective.
+
+Rank 3
+  Category : refunds
+  Source   : refunds_policy.txt
+  Distance : 0.6953
+  Text     : ShopKart Refund Policy. Refunds are credited within 5 to 7 business days after the returned item passes warehouse verification. Cash-on-delivery orders are refunded to the original UPI or bank account only. Partial refunds may apply for missing packaging or accessories. Track status in the ShopKart app under Orders.
+
+Answer: According to Excerpt 1, orders after 6 PM are dispatched next business day. 
+
+However, I do not have enough information to determine what day today is, as the policy excerpts do not contain enough information about business days.
+------------------------------------------------------------------------
+
+========================================================================
+Customer question: When will I get my refund after return?
+========================================================================
+
+Rank 1
+  Category : refunds
+  Source   : refunds_policy.txt
+  Distance : 0.3838
+  Text     : ShopKart Refund Policy. Refunds are credited within 5 to 7 business days after the returned item passes warehouse verification. Cash-on-delivery orders are refunded to the original UPI or bank account only. Partial refunds may apply for missing packaging or accessories. Track status in the ShopKart app under Orders.
+
+Rank 2
+  Category : returns
+  Source   : returns_policy.txt
+  Distance : 0.4928
+  Text     : ShopKart Returns Policy. Unopened items in original packaging may be returned within 7 calendar days of delivery. Return requests must be raised on the app before the window closes. Opened or used items are not eligible unless defective or damaged on arrival. Defect claims need photos within 48 hours of delivery. Electronics must pass warehouse quality check. Personal care and opened software keys cannot be returned unless defective.
+
+Rank 3
+  Category : warranty
+  Source   : warranty_policy.txt
+  Distance : 0.7157
+  Text     : ShopKart Warranty Policy. Electronics carry a 12-month manufacturer warranty from delivery date for manufacturing defects under normal use. Warranty does not cover physical damage, liquid exposure, unauthorised repair, or misuse. Claims need invoice, serial number, and photos within the warranty period.
+
+Answer: Refunds are credited within 5 to 7 business days after the returned item passes warehouse verification.
+------------------------------------------------------------------------
+
+========================================================================
+Customer question: When will my express order arrive in a metro city?
+========================================================================
+
+Rank 1
+  Category : shipping
+  Source   : shipping_policy.txt
+  Distance : 0.4822
+  Text     : ShopKart Shipping Policy. Standard delivery takes 3 to 5 business days after dispatch on business days only. Express delivery is paid and arrives in 1 to 2 business days in metro cities only. Non-metro pin codes are not eligible for express timelines. Orders after 6 PM dispatch next business day. Customers receive tracking links once the courier picks up the package.
+
+Rank 2
+  Category : refunds
+  Source   : refunds_policy.txt
+  Distance : 0.7814
+  Text     : ShopKart Refund Policy. Refunds are credited within 5 to 7 business days after the returned item passes warehouse verification. Cash-on-delivery orders are refunded to the original UPI or bank account only. Partial refunds may apply for missing packaging or accessories. Track status in the ShopKart app under Orders.
+
+Rank 3
+  Category : returns
+  Source   : returns_policy.txt
+  Distance : 0.7826
+  Text     : ShopKart Returns Policy. Unopened items in original packaging may be returned within 7 calendar days of delivery. Return requests must be raised on the app before the window closes. Opened or used items are not eligible unless defective or damaged on arrival. Defect claims need photos within 48 hours of delivery. Electronics must pass warehouse quality check. Personal care and opened software keys cannot be returned unless defective.
+
+Answer: According to our shipping policy, express delivery arrives in 1 to 2 business days in metro cities only.
+------------------------------------------------------------------------
+
+--- IMPROVED (strict prompt + category filter + top_k=5) ---
+
+========================================================================
+RUN: top_k=5 | filter=True | strict=True
+========================================================================
+
+========================================================================
+Customer question: Can I return a laptop charger if the box is opened?
+========================================================================
+
+Rank 1
+  Category : returns
+  Source   : returns_policy.txt
+  Distance : 0.6349
+  Text     : ShopKart Returns Policy. Unopened items in original packaging may be returned within 7 calendar days of delivery. Return requests must be raised on the app before the window closes. Opened or used items are not eligible unless defective or damaged on arrival. Defect claims need photos within 48 hours of delivery. Electronics must pass warehouse quality check. Personal care and opened software keys cannot be returned unless defective.
+
+Answer: Based on Excerpt 1, opened items are not eligible for return unless defective. However, it does not specifically exclude returned chargers from being opened.
+------------------------------------------------------------------------
+
+========================================================================
+Customer question: Is UPI refund available for prepaid orders?
+========================================================================
+
+Rank 1
+  Category : refunds
+  Source   : refunds_policy.txt
+  Distance : 0.4793
+  Text     : ShopKart Refund Policy. Refunds are credited within 5 to 7 business days after the returned item passes warehouse verification. Cash-on-delivery orders are refunded to the original UPI or bank account only. Partial refunds may apply for missing packaging or accessories. Track status in the ShopKart app under Orders.
+
+Answer: I do not have enough information in the provided policy excerpts.
+------------------------------------------------------------------------
+
+========================================================================
+Customer question: I returned a defective kettle on COD last week. When will the refund reach my UPI?
+========================================================================
+
+Rank 1
+  Category : returns
+  Source   : returns_policy.txt
+  Distance : 0.6974
+  Text     : ShopKart Returns Policy. Unopened items in original packaging may be returned within 7 calendar days of delivery. Return requests must be raised on the app before the window closes. Opened or used items are not eligible unless defective or damaged on arrival. Defect claims need photos within 48 hours of delivery. Electronics must pass warehouse quality check. Personal care and opened software keys cannot be returned unless defective.
+
+Answer: I do not have enough information in the provided policy excerpts regarding COD refunds, UPI payment, and refund processing time.
+------------------------------------------------------------------------
+
+========================================================================
+Customer question: My earphones got water damage after 8 months. Is repair covered?
+========================================================================
+
+Rank 1
+  Category : warranty
+  Source   : warranty_policy.txt
+  Distance : 0.7068
+  Text     : ShopKart Warranty Policy. Electronics carry a 12-month manufacturer warranty from delivery date for manufacturing defects under normal use. Warranty does not cover physical damage, liquid exposure, unauthorised repair, or misuse. Claims need invoice, serial number, and photos within the warranty period.
+
+Answer: I do not have enough information in the provided policy excerpts to answer your question about whether the repair is covered. Excerpt 1 only mentions liquid exposure as a non-covered situation, but it doesn't explicitly state what happens if there is water damage outside of the warranty period.
+------------------------------------------------------------------------
+
+========================================================================
+Customer question: Will express shipping reach my non-metro pin code in 1 day?
+========================================================================
+
+Rank 1
+  Category : shipping
+  Source   : shipping_policy.txt
+  Distance : 0.4566
+  Text     : ShopKart Shipping Policy. Standard delivery takes 3 to 5 business days after dispatch on business days only. Express delivery is paid and arrives in 1 to 2 business days in metro cities only. Non-metro pin codes are not eligible for express timelines. Orders after 6 PM dispatch next business day. Customers receive tracking links once the courier picks up the package.
+
+Answer: According to our shipping policy, non-metro pin codes are not eligible for express timelines. Therefore, express shipping may not reach your non-metro pin code in 1 day.
+------------------------------------------------------------------------
+
+========================================================================
+Customer question: I ordered at 7 PM yesterday. When will standard shipping dispatch?
+========================================================================
+
+Rank 1
+  Category : shipping
+  Source   : shipping_policy.txt
+  Distance : 0.4442
+  Text     : ShopKart Shipping Policy. Standard delivery takes 3 to 5 business days after dispatch on business days only. Express delivery is paid and arrives in 1 to 2 business days in metro cities only. Non-metro pin codes are not eligible for express timelines. Orders after 6 PM dispatch next business day. Customers receive tracking links once the courier picks up the package.
+
+Answer: Since orders after 6 PM dispatch next business day, your order will be dispatched today.
+------------------------------------------------------------------------
+
+========================================================================
+Customer question: When will I get my refund after return?
+========================================================================
+
+Rank 1
+  Category : returns
+  Source   : returns_policy.txt
+  Distance : 0.4928
+  Text     : ShopKart Returns Policy. Unopened items in original packaging may be returned within 7 calendar days of delivery. Return requests must be raised on the app before the window closes. Opened or used items are not eligible unless defective or damaged on arrival. Defect claims need photos within 48 hours of delivery. Electronics must pass warehouse quality check. Personal care and opened software keys cannot be returned unless defective.
+
+Answer: I do not have enough information in the provided policy excerpts to answer your question.
+------------------------------------------------------------------------
+
+========================================================================
+Customer question: When will my express order arrive in a metro city?
+========================================================================
+
+Rank 1
+  Category : shipping
+  Source   : shipping_policy.txt
+  Distance : 0.4822
+  Text     : ShopKart Shipping Policy. Standard delivery takes 3 to 5 business days after dispatch on business days only. Express delivery is paid and arrives in 1 to 2 business days in metro cities only. Non-metro pin codes are not eligible for express timelines. Orders after 6 PM dispatch next business day. Customers receive tracking links once the courier picks up the package.
+
+Answer: Your express order will arrive in 1 to 2 business days in a metro city.
+------------------------------------------------------------------------
