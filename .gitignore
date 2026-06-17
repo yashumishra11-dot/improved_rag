@@ -1,3 +1,4 @@
 .env
 chroma_store/
+output.txt
 __pycache__/
